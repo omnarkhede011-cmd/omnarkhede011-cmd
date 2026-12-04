@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi, I'm Om Narkhede! 👋
 
-<!--
-**omnarkhede011-cmd/omnarkhede011-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 FY BCA Student  
+💻 Aspiring Full Stack Developer  
+🚀 Currently learning and building projects.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing Bachelor of Computer Applications (BCA).
+- 🌱 Learning Full Stack Web Development.
+- 💡 Interested in Web Development and Programming.
+- 🔭 Building projects to improve my coding skills.
+- 🎯 Goal: Become a Full Stack Developer.
+
+## 🛠️ Skills & Technologies
+
+**Frontend**
+- HTML
+- CSS
+- JavaScript (Learning)
+
+**Programming Languages**
+- C
+- C++
+- Java
+
+**Tools**
+- Git
+- GitHub
+- VS Code
+
+## 📚 Currently Learning
+
+- JavaScript
+- Advanced CSS
+- Git & GitHub
+- Full Stack Development
+
+## 🚀 My Projects
+
+Coming soon! I'm working on new projects and improving my development skills.
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/omnarkhede011-cmd
+
+---
+
+⭐ Thanks for visiting my profile!
