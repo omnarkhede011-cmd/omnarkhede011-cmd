@@ -43,6 +43,8 @@ Coming soon! I'm working on new projects and improving my development skills.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/omnarkhede011-cmd
+- email:omnarkhede011@gamil.com
+- contact no:9021053259
 
 ---
 
